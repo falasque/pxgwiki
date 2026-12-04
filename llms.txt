@@ -1,0 +1,53 @@
+# PxG Wiki
+
+> Wiki e mapa interativo do PokeXGames (PxG), MMORPG brasileiro de Pokémon. Mostra onde fica o respawn de cada Pokémon (coordenadas x, y, z de Kanto e Johto), o que cada Pokémon dropa com chance, onde farmar cada item, receitas das profissões e o mapa full para o cliente.
+
+Os dados vêm da Pokédex do próprio jogo, da wiki oficial (wiki.pokexgames.com) e de mapeamentos da comunidade. As coordenadas usam o formato do jogo: x, y, z, em que z é o andar.
+
+## Páginas principais
+
+- [Mapa interativo](https://pxgwiki.com/#/mapa): respawns de todos os Pokémon em Kanto e Johto, por andar.
+- [Pokédex](https://pxgwiki.com/pokedex/): 1225 Pokémon com respawns, drops, evolução e efetividade.
+- [Itens](https://pxgwiki.com/itens/): 2236 itens com quem dropa, chance e receitas.
+- [Profissões](https://pxgwiki.com/profissoes/): receitas de Engenheiro, Professor, Estilista, Aventureiro e workshops, por nível de bancada.
+- [Nightmare World](https://pxgwiki.com/nightmare-world/): hunts da Nightmare World com cidade e dificuldade.
+- [Mapa full](https://pxgwiki.com/mapa-full/): download do minimap.otmm e como instalar pelo launcher.
+
+## Perguntas que este site responde
+
+- Onde encontrar um Pokémon no PxG: https://pxgwiki.com/pokedex/<pokemon>/ (ex.: https://pxgwiki.com/pokedex/bulbasaur/)
+- Onde dropar um item no PxG: https://pxgwiki.com/itens/<item>/ (ex.: https://pxgwiki.com/itens/leaves/)
+- Receitas e materiais de uma profissão: https://pxgwiki.com/profissoes/<profissao>/
+- Como instalar o mapa full do PxG: https://pxgwiki.com/mapa-full/
+
+## Pokémon com mais respawns mapeados
+
+- [Caterpie](https://pxgwiki.com/pokedex/caterpie/): 275 respawns
+- [Bellsprout](https://pxgwiki.com/pokedex/bellsprout/): 187 respawns
+- [Oddish](https://pxgwiki.com/pokedex/oddish/): 182 respawns
+- [Metapod](https://pxgwiki.com/pokedex/metapod/): 143 respawns
+- [Zubat](https://pxgwiki.com/pokedex/zubat/): 133 respawns
+- [Weepinbell](https://pxgwiki.com/pokedex/weepinbell/): 130 respawns
+- [Gloom](https://pxgwiki.com/pokedex/gloom/): 124 respawns
+- [Geodude](https://pxgwiki.com/pokedex/geodude/): 113 respawns
+- [Tangela](https://pxgwiki.com/pokedex/tangela/): 109 respawns
+- [Krabby](https://pxgwiki.com/pokedex/krabby/): 101 respawns
+- [Paras](https://pxgwiki.com/pokedex/paras/): 100 respawns
+- [Rattata](https://pxgwiki.com/pokedex/rattata/): 90 respawns
+- [Shellder](https://pxgwiki.com/pokedex/shellder/): 89 respawns
+- [Weedle](https://pxgwiki.com/pokedex/weedle/): 79 respawns
+- [Graveler](https://pxgwiki.com/pokedex/graveler/): 63 respawns
+- [Abra](https://pxgwiki.com/pokedex/abra/): 59 respawns
+- [Bulbasaur](https://pxgwiki.com/pokedex/bulbasaur/): 59 respawns
+- [Goldeen](https://pxgwiki.com/pokedex/goldeen/): 58 respawns
+- [Psyduck](https://pxgwiki.com/pokedex/psyduck/): 47 respawns
+- [Kakuna](https://pxgwiki.com/pokedex/kakuna/): 42 respawns
+- [Poliwag](https://pxgwiki.com/pokedex/poliwag/): 42 respawns
+- [Bayleef](https://pxgwiki.com/pokedex/bayleef/): 41 respawns
+- [Haunter](https://pxgwiki.com/pokedex/haunter/): 41 respawns
+- [Pidgeot](https://pxgwiki.com/pokedex/pidgeot/): 39 respawns
+- [Kadabra](https://pxgwiki.com/pokedex/kadabra/): 37 respawns
+
+## Dados
+
+- Sitemap: https://pxgwiki.com/sitemap.xml
